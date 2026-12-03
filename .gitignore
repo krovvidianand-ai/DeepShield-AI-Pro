@@ -1,0 +1,12 @@
+.venv/
+.runtime/
+node_modules/
+dist/
+__pycache__/
+.pytest_cache/
+*.pyc
+.env
+data/
+model_weights/**/*.onnx
+model_weights/**/*.part
+test-results/
